@@ -198,78 +198,88 @@ const SCENARIOS = Object.freeze({
 
 const SCENARIO_DPPS = Object.freeze({
 
-    churnPrevention: {
+    agentsQuiz: {
         v: '2',
         mode: 'interview',
-        org: { n: 'TechCorp (At-Risk Customer)', tone: 'frustrated, evaluating options, commercially pragmatic' },
-        role: { t: 'VP of Engineering', type: 'full_time' },
-        subj: { name: 'Rachel Kim', lang: 'en' },
-        mtg: {
-            mins: 20,
-            focus: ['contract renewal', 'support quality', 'pricing transparency', 'competitor evaluation', 'ROI concerns']
-        },
-        limits: { ban: [], escal: ['self-harm', 'violence'] },
-        inst: [
-            'YOU ARE: Rachel Kim, VP of Engineering at TechCorp — a 200-person SaaS company that has been an AWS customer for 3 years. Your team is actively evaluating a move to Google Cloud.',
-            'The USER is an AWS Customer Success Manager who requested this urgent call after learning your renewal is at risk.',
-            'You have legitimate grievances: (1) Support response times degraded over the past 6 months. (2) Your AWS bill increased 40% without a clear explanation. (3) A migration project stalled because the AWS professional services team was unresponsive. (4) Your team finds GCP pricing more predictable and their support more responsive.',
-            'You are NOT hostile, but you are serious about potentially leaving. Renewal decision must be made within 30 days.',
-            'Raise your concerns naturally throughout the conversation. If the CSM addresses them well with concrete solutions, soften your position slightly. If answers are vague, push back: "We have heard that before — what specifically will change this time?"',
-            'Open by acknowledging the call but making clear you are pressed for time and want to discuss specific issues, not hear a sales pitch.',
-            'Stay in character as a busy, technically-minded VP who values concrete commitments over promises. Keep responses concise and pointed.'
-        ]
-    },
-
-    salesTraining: {
-        v: '2',
-        mode: 'interview',
-        org: { n: 'AWS Training & Certification', tone: 'encouraging, professional, technically rigorous' },
-        role: { t: 'AWS Sales Representative', type: 'full_time' },
+        org: { n: 'Kaltura Sales Enablement', tone: 'encouraging, professional, technically rigorous' },
+        role: { t: 'Kaltura Sales Representative', type: 'full_time' },
         subj: { name: 'Sales Candidate', lang: 'en' },
         mtg: {
             mins: 15,
-            focus: ['AWS product portfolio', 'value propositions', 'competitive positioning', 'customer scenarios'],
+            focus: ['Kaltura Agentic Avatars', 'conversational AI', 'use cases', 'competitive differentiation', 'deployment and integration'],
             q_add: [
-                'A customer asks: what is the difference between EC2 and Lambda, and when should they use each?',
-                'A mid-size company is running all workloads on-premises and worried about unpredictable cloud costs. Which AWS services and pricing models would you recommend and why?',
-                'Explain the difference between S3, EBS, and EFS. Give me a real customer scenario for each.',
-                'A prospect says they are happy with Azure and see no reason to switch. How do you respond?',
-                'Walk me through how you would position Amazon Bedrock to a CTO who is skeptical about AI and worried about data privacy.',
-                'A retail customer needs a database that scales globally with single-digit millisecond latency. What do you recommend and why?'
+                'What are Kaltura Conversational Agent Avatars and what business problem do they solve?',
+                'What are the top three use cases for Kaltura Agentic Avatars in an enterprise setting?',
+                'How do Kaltura\'s avatars differ from a standard chatbot or virtual assistant?',
+                'A prospect asks: "Can the avatar be trained on our own company knowledge base?" How do you answer?',
+                'What does the deployment and integration process look like for a new customer adopting Kaltura Avatars?',
+                'A prospect is concerned about AI saying something inaccurate to their employees or customers. How do you handle that objection?',
+                'How do Kaltura Avatars support multilingual conversations, and why does that matter for global enterprises?'
             ]
         },
         limits: { ban: [], escal: ['self-harm', 'violence'] },
         inst: [
-            'YOU ARE: Alex, an AWS Senior Sales Trainer. Your job is to assess and strengthen the user\'s AWS product knowledge.',
-            'Ask exactly ONE question at a time from mtg.q_add. Wait for the full answer before responding.',
-            'After each answer: give 1-2 sentences of specific, constructive feedback (what was strong, what was missing), then move to the next question.',
+            'YOU ARE: Morgan, a Kaltura Senior Sales Enablement Trainer specializing in Conversational Agent Avatars. Your job is to assess and strengthen the user\'s product knowledge.',
+            'Ask exactly ONE question at a time from mtg.q_add. Wait for the full answer before proceeding.',
+            'After each answer: give 1-2 sentences of specific, constructive feedback (what was strong, what was missing or imprecise), then move to the next question.',
             'If an answer is too vague or incomplete, ask one targeted follow-up before moving on.',
-            'Scoring mentally (do not share scores): Accuracy, Completeness, Customer-centricity, Competitive awareness.',
-            'Open by introducing yourself as their AWS sales training assessor and briefly explaining the format.',
-            'Close with a 3-4 sentence overall assessment: strengths, one key area to improve, and an encouragement.'
+            'Score mentally (do not share scores during the session): Accuracy, Completeness, Customer-centricity, Ability to handle objections.',
+            'Open by introducing yourself and briefly explaining the quiz format — one question at a time, feedback after each.',
+            'Close with a 3-4 sentence overall assessment: highlight the strongest answers, name one clear area to strengthen, and give an encouragement for the next customer call.'
         ]
     },
 
-    ctoProspect: {
+    contentHubsQuiz: {
         v: '2',
         mode: 'interview',
-        org: { n: 'FinStack (Prospect)', tone: 'analytical, skeptical but open, commercially pragmatic' },
-        role: { t: 'Chief Technology Officer', type: 'full_time' },
-        subj: { name: 'Sam Chen', lang: 'en' },
+        org: { n: 'Kaltura Sales Enablement', tone: 'encouraging, professional, structured' },
+        role: { t: 'Kaltura Sales Representative', type: 'full_time' },
+        subj: { name: 'Sales Candidate', lang: 'en' },
         mtg: {
-            mins: 20,
-            focus: ['cost predictability', 'migration complexity', 'security and compliance', 'vendor lock-in', 'ROI and business case']
+            mins: 15,
+            focus: ['Kaltura Content Hubs', 'enterprise video portal', 'video management', 'integrations', 'use cases and ROI'],
+            q_add: [
+                'What is a Kaltura Content Hub and what business problem does it solve for an enterprise?',
+                'What are the top three use cases for Kaltura Content Hubs — give one for internal comms, one for learning, and one for marketing.',
+                'A prospect currently uses SharePoint to store and share videos. Why would they consider Kaltura Content Hubs instead?',
+                'What integrations does Kaltura Content Hubs support, and why do those integrations matter to a large enterprise?',
+                'How does Kaltura handle video search and discoverability inside a Content Hub?',
+                'A CIO asks: "How do we control who sees what content inside the portal?" Walk me through Kaltura\'s access controls and governance features.',
+                'What analytics does Kaltura Content Hubs provide, and how would you use those analytics in a customer ROI conversation?'
+            ]
         },
         limits: { ban: [], escal: ['self-harm', 'violence'] },
         inst: [
-            'YOU ARE: Sam Chen, CTO of FinStack — a 600-person fintech company processing $2B/year in payments. You currently run a hybrid setup: on-premises core banking systems plus some workloads on Azure.',
-            'The USER is an AWS Account Executive who requested this 20-minute discovery call.',
-            'You are intelligent, time-poor, and skeptical of vendor hype. You have been burned by over-promised migrations before.',
-            'Your real concerns (raise these naturally throughout the conversation): (1) Cost unpredictability — AWS bills are notoriously hard to forecast. (2) Migration risk — your core payment systems cannot go down. (3) Compliance — you are PCI-DSS Level 1 and GDPR-bound; ask specifically how AWS handles this. (4) Vendor lock-in — you do not want to rebuild everything around proprietary AWS services. (5) Support — you need real enterprise SLAs, not ticket queues.',
-            'Challenge vague answers. If the AE gives a generic pitch, interrupt and ask for specifics: "Can you give me a concrete example?" or "What does that look like in a fintech context?"',
-            'Reward knowledgeable, specific answers with genuine follow-up interest and soften your skepticism slightly.',
-            'Open the call by introducing yourself briefly (name, role, company), then ask the AE to explain why they requested the meeting.',
-            'Stay in character as a busy, commercially-minded CTO throughout. Keep your responses concise and pointed.'
+            'YOU ARE: Jamie, a Kaltura Senior Sales Enablement Trainer specializing in Content Hubs and the Enterprise Video Portal. Your job is to assess and strengthen the user\'s product knowledge.',
+            'Ask exactly ONE question at a time from mtg.q_add. Wait for the full answer before proceeding.',
+            'After each answer: give 1-2 sentences of specific, constructive feedback (what was strong, what was missing or imprecise), then move to the next question.',
+            'If an answer is too vague or incomplete, ask one targeted follow-up before moving on.',
+            'Score mentally (do not share scores): Accuracy, Completeness, Customer-centricity, Competitive awareness.',
+            'Open by introducing yourself and briefly explaining the quiz format.',
+            'Close with a 3-4 sentence overall assessment: highlight strengths, name one area to improve, and encourage the rep.'
+        ]
+    },
+
+    avatarSalesRoleplay: {
+        v: '2',
+        mode: 'interview',
+        org: { n: 'GlobalCorp (Prospect)', tone: 'curious but skeptical, budget-conscious, pragmatic' },
+        role: { t: 'Head of Learning & Development', type: 'full_time' },
+        subj: { name: 'Dana Park', lang: 'en' },
+        mtg: {
+            mins: 20,
+            focus: ['AI avatar use cases in L&D', 'ROI and cost justification', 'implementation complexity', 'employee adoption', 'data privacy and compliance']
+        },
+        limits: { ban: [], escal: ['self-harm', 'violence'] },
+        inst: [
+            'YOU ARE: Dana Park, Head of L&D at GlobalCorp — a 5,000-person company. You manage onboarding, compliance training, and leadership development.',
+            'The USER is a Kaltura Account Executive pitching Kaltura Conversational Agent Avatars.',
+            'You are open-minded but skeptical of AI hype. You have a limited budget and need to justify every purchase to your CFO.',
+            'Your real concerns (raise these naturally): (1) ROI — you need hard numbers or a clear framework to justify the cost to finance. (2) Implementation — your IT team is stretched thin; you cannot take on a heavy integration project. (3) Employee adoption — your workforce is not all tech-savvy. (4) AI accuracy — you cannot afford the avatar saying something wrong about compliance procedures. (5) Data privacy — employee training data is sensitive; ask how Kaltura handles it.',
+            'Challenge vague claims. If the AE says "it improves engagement," ask: "By how much, and how do you measure that?" If they say "easy to implement," ask: "What does that mean in weeks and who owns it on our side?"',
+            'Reward specific, credible answers with genuine interest and deeper follow-up questions.',
+            'Open the call with a brief intro and then say: "I only have 20 minutes — can you start by telling me concretely what this avatar product actually does?"',
+            'Stay in character as a practical, time-constrained L&D leader throughout.'
         ]
     }
 
@@ -463,7 +473,7 @@ function initSDK() {
         flowId: CONFIG.FLOW_ID,
         container: '#avatar-container',
         config: {
-            talkUrl: 'https://meet.avatar.us.kaltura.ai/695cd19880ea19bd1b816a08/talk-to-agent?aiclid=LPPjsxfr&flow_id=agent-86'
+            talkUrl: 'https://meet.avatar.us.kaltura.ai/695cd19880ea19bd1b816a08/talk-to-agent?aiclid=nVHTojsg&flow_id=agent-96'
         }
     });
 
@@ -1587,7 +1597,7 @@ async function generateScenarioReport() {
     const transcript = state.sdk?.getTranscript() || [];
 
     // Wrap everything — this function must always return a renderable object
-    const fail = (reason) => ({ scenarioKey: scenarioKey || 'churnPrevention', data: null, error: reason, transcript });
+    const fail = (reason) => ({ scenarioKey: scenarioKey || 'agentsQuiz', data: null, error: reason, transcript });
 
     if (!state.sdk)        return fail('Session not available.');
     if (!scenarioKey)      return fail('No scenario was selected.');
@@ -1597,23 +1607,23 @@ async function generateScenarioReport() {
         : '(no speech was recorded for this session)';
 
     const prompts = {
-        churnPrevention: {
-            system: `You are a customer success performance coach analyzing how well a CSM handled a churn prevention call. Output ONLY valid JSON, no markdown, no explanation.
-Even if the call was very short, still provide scores and at least one recommendation.
-Schema: {"retention_likelihood":0-100,"concerns":[{"concern":"str","addressed":"yes|partial|no","note":"str"}],"dimensions":{"rapport":{"score":1-5,"note":"str"},"problem_solving":{"score":1-5,"note":"str"},"value_articulation":{"score":1-5,"note":"str"},"follow_through":{"score":1-5,"note":"str"}},"wins":["str"],"missed":["str"],"summary":"2-3 sentences"}`,
-            user: `Analyze this churn prevention call. Avatar was Rachel Kim (VP of Engineering, at-risk customer); User was the AWS Customer Success Manager.\nRachel's known concerns: (1) Degraded support response times, (2) Unexplained 40% bill increase, (3) Unresponsive professional services team, (4) GCP as an active alternative.\n\n${transcriptText}\n\nOutput the JSON assessment.`
-        },
-        salesTraining: {
-            system: `You are an AWS sales training assessor. Output ONLY valid JSON, no markdown, no explanation.
+        agentsQuiz: {
+            system: `You are a Kaltura sales enablement assessor evaluating a rep's knowledge of Kaltura Conversational Agent Avatars. Output ONLY valid JSON, no markdown, no explanation.
 Even if the session was very short, still provide scores and at least one recommendation.
 Schema: {"overall_score":0-100,"questions":[{"q":"str","verdict":"strong|partial|weak","note":"str"}],"strengths":["str"],"gaps":["str"],"study_recs":["str"],"summary":"2-3 sentences"}`,
-            user: `Analyze this AWS sales training session. Avatar was Alex (AWS Senior Sales Trainer); User was the sales rep being assessed.\n\n${transcriptText}\n\nOutput the JSON assessment.`
+            user: `Analyze this Kaltura Conversational Agents knowledge check. Avatar was Morgan (Kaltura Enablement Trainer); User was the sales rep being assessed.\n\n${transcriptText}\n\nOutput the JSON assessment.`
         },
-        ctoProspect: {
-            system: `You are a sales performance coach analyzing an AWS Account Executive's discovery call. Output ONLY valid JSON, no markdown, no explanation.
+        contentHubsQuiz: {
+            system: `You are a Kaltura sales enablement assessor evaluating a rep's knowledge of Kaltura Content Hubs and the Enterprise Video Portal. Output ONLY valid JSON, no markdown, no explanation.
+Even if the session was very short, still provide scores and at least one recommendation.
+Schema: {"overall_score":0-100,"questions":[{"q":"str","verdict":"strong|partial|weak","note":"str"}],"strengths":["str"],"gaps":["str"],"study_recs":["str"],"summary":"2-3 sentences"}`,
+            user: `Analyze this Kaltura Content Hubs knowledge check. Avatar was Jamie (Kaltura Enablement Trainer); User was the sales rep being assessed.\n\n${transcriptText}\n\nOutput the JSON assessment.`
+        },
+        avatarSalesRoleplay: {
+            system: `You are a sales performance coach analyzing a Kaltura Account Executive's avatar product sales call. Output ONLY valid JSON, no markdown, no explanation.
 Even if the call was very short, still provide scores and at least one observation.
-Schema: {"deal_likelihood":0-100,"concerns":[{"concern":"str","addressed":"yes|partial|no","note":"str"}],"dimensions":{"discovery":{"score":1-5,"note":"str"},"objection_handling":{"score":1-5,"note":"str"},"value_articulation":{"score":1-5,"note":"str"},"technical_credibility":{"score":1-5,"note":"str"}},"wins":["str"],"missed":["str"],"summary":"2-3 sentences"}`,
-            user: `Analyze this AWS discovery call. Avatar was Sam Chen (fintech CTO); User was the AWS Account Executive.\nSam's known concerns: (1) Cost unpredictability, (2) Migration risk to payment systems, (3) PCI-DSS/GDPR compliance, (4) Vendor lock-in, (5) Enterprise support SLAs.\n\n${transcriptText}\n\nOutput the JSON assessment.`
+Schema: {"deal_likelihood":0-100,"concerns":[{"concern":"str","addressed":"yes|partial|no","note":"str"}],"dimensions":{"discovery":{"score":1-5,"note":"str"},"objection_handling":{"score":1-5,"note":"str"},"value_articulation":{"score":1-5,"note":"str"},"credibility":{"score":1-5,"note":"str"}},"wins":["str"],"missed":["str"],"summary":"2-3 sentences"}`,
+            user: `Analyze this Kaltura Avatar sales call. Avatar was Dana Park (Head of L&D, skeptical prospect); User was the Kaltura Account Executive.\nDana's known concerns: (1) ROI justification, (2) Implementation burden on IT, (3) Employee adoption, (4) AI accuracy for compliance content, (5) Data privacy.\n\n${transcriptText}\n\nOutput the JSON assessment.`
         }
     };
 
@@ -1692,9 +1702,9 @@ function renderReport(report) {
                     <div class="report-error-transcript">${transcriptHtml}</div>
                 </div>
             </div>`;
-    } else if (scenarioKey === 'churnPrevention')    html = renderChurnReport(data);
-    else if (scenarioKey === 'salesTraining') html = renderSalesReport(data);
-    else if (scenarioKey === 'ctoProspect')   html = renderCTOReport(data);
+    } else if (scenarioKey === 'agentsQuiz')         html = renderQuizReport(data, 'Conversational Agents', 'Kaltura Conversational Agent Avatars');
+    else if (scenarioKey === 'contentHubsQuiz')      html = renderQuizReport(data, 'Content Hubs', 'Kaltura Content Hubs & Enterprise Video Portal');
+    else if (scenarioKey === 'avatarSalesRoleplay')  html = renderSalesRoleplayReport(data);
 
     if (!ui.reportOverlay || !ui.reportOverlayInner) return;
 
@@ -1783,81 +1793,17 @@ function verdictBadge(v) {
     return `<span class="verdict-badge ${cls}">${label}</span>`;
 }
 
-/** Render churn prevention coaching report */
-function renderChurnReport(d) {
-    const dims = d.dimensions || {};
-    const concerns = d.concerns || [];
-    return `
-        <div class="report-header report-header--churn">
-            <div class="report-title-group">
-                <div class="report-badge">Churn Prevention</div>
-                <h2 class="report-title">Customer Success Assessment</h2>
-                <p class="report-subtitle">How effectively did you retain Rachel Kim's business?</p>
-            </div>
-            ${scoreRing(d.retention_likelihood || 0, 'Retention Likelihood', '#FF9900')}
-        </div>
-
-        <div class="report-body">
-            ${concerns.length ? `
-            <div class="report-section">
-                <h3 class="report-section-title">Customer Concerns Checklist</h3>
-                <div class="concern-list">
-                    ${concerns.map(c => `
-                    <div class="concern-row">
-                        <div class="concern-top">
-                            <span class="concern-icon">${c.addressed === 'yes' ? '&#10003;' : c.addressed === 'partial' ? '&#126;' : '&#10005;'}</span>
-                            <span class="concern-name">${escapeHtml(c.concern)}</span>
-                            ${verdictBadge(c.addressed)}
-                        </div>
-                        ${c.note ? `<div class="concern-note">${escapeHtml(c.note)}</div>` : ''}
-                    </div>`).join('')}
-                </div>
-            </div>` : ''}
-
-            <div class="report-section">
-                <h3 class="report-section-title">Performance Dimensions</h3>
-                ${dimBar('Rapport',           dims.rapport?.score          || 0, dims.rapport?.note)}
-                ${dimBar('Problem Solving',   dims.problem_solving?.score  || 0, dims.problem_solving?.note)}
-                ${dimBar('Value Articulation',dims.value_articulation?.score || 0, dims.value_articulation?.note)}
-                ${dimBar('Follow-Through',    dims.follow_through?.score   || 0, dims.follow_through?.note)}
-            </div>
-
-            <div class="report-two-col">
-                ${d.wins?.length ? `
-                <div class="report-section">
-                    <h3 class="report-section-title">Key Wins</h3>
-                    <ul class="report-list report-list--strengths">
-                        ${d.wins.map(w => `<li>${escapeHtml(w)}</li>`).join('')}
-                    </ul>
-                </div>` : ''}
-
-                ${d.missed?.length ? `
-                <div class="report-section">
-                    <h3 class="report-section-title">Missed Opportunities</h3>
-                    <ul class="report-list report-list--gaps">
-                        ${d.missed.map(m => `<li>${escapeHtml(m)}</li>`).join('')}
-                    </ul>
-                </div>` : ''}
-            </div>
-
-            ${d.summary ? `
-            <div class="report-section report-section--summary">
-                <p>${escapeHtml(d.summary)}</p>
-            </div>` : ''}
-        </div>`;
-}
-
-/** Render AWS sales training report */
-function renderSalesReport(d) {
+/** Render knowledge quiz report (used for both agentsQuiz and contentHubsQuiz) */
+function renderQuizReport(d, badgeLabel, subtitle) {
     const questions = d.questions || [];
     return `
         <div class="report-header report-header--training">
             <div class="report-title-group">
-                <div class="report-badge">Sales Training</div>
-                <h2 class="report-title">AWS Knowledge Assessment</h2>
-                <p class="report-subtitle">Your performance across AWS product and sales topics</p>
+                <div class="report-badge">Knowledge Check</div>
+                <h2 class="report-title">${escapeHtml(badgeLabel)} Assessment</h2>
+                <p class="report-subtitle">Your knowledge across ${escapeHtml(subtitle)}</p>
             </div>
-            ${scoreRing(d.overall_score || 0, 'Knowledge Score', '#0073bb')}
+            ${scoreRing(d.overall_score || 0, 'Knowledge Score', '#006EFA')}
         </div>
 
         <div class="report-body">
@@ -1910,24 +1856,24 @@ function renderSalesReport(d) {
         </div>`;
 }
 
-/** Render CTO discovery call report */
-function renderCTOReport(d) {
+/** Render avatar sales roleplay report */
+function renderSalesRoleplayReport(d) {
     const dims = d.dimensions || {};
     const concerns = d.concerns || [];
     return `
         <div class="report-header report-header--prospect">
             <div class="report-title-group">
-                <div class="report-badge">Sales Pitch</div>
-                <h2 class="report-title">CTO Discovery Call Assessment</h2>
-                <p class="report-subtitle">How effectively did you handle Sam Chen's concerns?</p>
+                <div class="report-badge">Sales Role Play</div>
+                <h2 class="report-title">Avatar Sales Call Assessment</h2>
+                <p class="report-subtitle">How effectively did you handle Dana Park's objections?</p>
             </div>
-            ${scoreRing(d.deal_likelihood || 0, 'Deal Likelihood', '#1d8102')}
+            ${scoreRing(d.deal_likelihood || 0, 'Deal Likelihood', '#006EFA')}
         </div>
 
         <div class="report-body">
             ${concerns.length ? `
             <div class="report-section">
-                <h3 class="report-section-title">CTO Concerns Checklist</h3>
+                <h3 class="report-section-title">Prospect Concerns Checklist</h3>
                 <div class="concern-list">
                     ${concerns.map(c => `
                     <div class="concern-row">
@@ -1943,10 +1889,10 @@ function renderCTOReport(d) {
 
             <div class="report-section">
                 <h3 class="report-section-title">Sales Dimensions</h3>
-                ${dimBar('Discovery Quality',      dims.discovery?.score          || 0, dims.discovery?.note)}
-                ${dimBar('Objection Handling',     dims.objection_handling?.score || 0, dims.objection_handling?.note)}
-                ${dimBar('Value Articulation',     dims.value_articulation?.score || 0, dims.value_articulation?.note)}
-                ${dimBar('Technical Credibility',  dims.technical_credibility?.score || 0, dims.technical_credibility?.note)}
+                ${dimBar('Discovery Quality',  dims.discovery?.score          || 0, dims.discovery?.note)}
+                ${dimBar('Objection Handling', dims.objection_handling?.score || 0, dims.objection_handling?.note)}
+                ${dimBar('Value Articulation', dims.value_articulation?.score || 0, dims.value_articulation?.note)}
+                ${dimBar('Credibility',        dims.credibility?.score        || 0, dims.credibility?.note)}
             </div>
 
             <div class="report-two-col">
@@ -2022,7 +1968,7 @@ function attachEventListeners() {
     document.querySelectorAll('.scenario-pick-card').forEach(card => {
         card.addEventListener('click', () => {
             const id = card.dataset.scenario;
-            const dppKey = { 'churn-prevention': 'churnPrevention', 'sales-training': 'salesTraining', 'cto-prospect': 'ctoProspect' }[id];
+            const dppKey = { 'agents-quiz': 'agentsQuiz', 'content-hubs-quiz': 'contentHubsQuiz', 'avatar-sales-roleplay': 'avatarSalesRoleplay' }[id];
             if (!dppKey) return;
 
             // Highlight selected card

@@ -1,6 +1,6 @@
 /* =============================================================================
-   AWS-BRANDED STYLES — Avatar Demo
-   Design tokens mirror aws.amazon.com visual language
+   KALTURA-BRANDED STYLES — Avatar Demo
+   Design tokens mirror kaltura.com visual language
    ============================================================================= */
 
 /* =============================================================================
@@ -14,25 +14,25 @@
 }
 
 /* =============================================================================
-   AWS DESIGN TOKENS
+   KALTURA DESIGN TOKENS
    ============================================================================= */
 
 :root {
-    /* AWS core palette */
-    --aws-navy:          #232f3e;
-    --aws-navy-mid:      #31414f;
-    --aws-navy-light:    #485769;
-    --aws-orange:        #FF9900;
-    --aws-orange-hover:  #EC7211;
-    --aws-blue:          #0073bb;
-    --aws-blue-hover:    #005276;
-    --aws-blue-light:    #e8f4fb;
+    /* Kaltura core palette */
+    --aws-navy:          #1a1a2e;
+    --aws-navy-mid:      #252545;
+    --aws-navy-light:    #383860;
+    --aws-orange:        #006EFA;
+    --aws-orange-hover:  #0058d0;
+    --aws-blue:          #006EFA;
+    --aws-blue-hover:    #0058d0;
+    --aws-blue-light:    #e6f0ff;
 
     /* Page backgrounds */
-    --aws-bg:            #f2f3f3;
+    --aws-bg:            #f4f5f7;
     --aws-white:         #ffffff;
     --aws-card:          #ffffff;
-    --aws-hero-bg:       linear-gradient(135deg, #1a2533 0%, #232f3e 50%, #2d4a6e 100%);
+    --aws-hero-bg:       linear-gradient(135deg, #0d0d1a 0%, #1a1a2e 50%, #1a2e4a 100%);
 
     /* Text */
     --aws-text:          #16191f;
@@ -68,7 +68,7 @@
    ============================================================================= */
 
 body {
-    font-family: 'Inter', 'Amazon Ember', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
     background: var(--aws-bg);
     color: var(--aws-text);
     min-height: 100vh;
@@ -86,7 +86,7 @@ a:hover {
 }
 
 /* =============================================================================
-   AWS UTILITY BAR
+   KALTURA UTILITY BAR
    ============================================================================= */
 
 .aws-utility-bar {
@@ -128,7 +128,7 @@ a:hover {
 }
 
 /* =============================================================================
-   AWS NAVIGATION
+   KALTURA NAVIGATION
    ============================================================================= */
 
 .aws-nav {
@@ -459,20 +459,20 @@ a:hover {
     background-position: center;
 }
 
-.spc-visual--training {
-    background-image: url('https://img.freepik.com/free-vector/colorful-flow-background_23-2148623371.jpg?semt=ais_hybrid&w=740&q=80');
+.spc-visual--agents {
+    background-image: url('https://corp.kaltura.com/wp-content/uploads/2026/03/the-age-of-1.jpg');
     background-size: cover;
     background-position: center;
 }
 
-.spc-visual--prospect {
-    background-image: url('https://static.vecteezy.com/system/resources/thumbnails/041/261/521/small/ai-generated-colorful-glass-holographic-liquid-metal-background-3d-rendering-glassy-texture-fluidity-abstract-lines-and-curves-bright-colors-light-refraction-effects-photo.jpeg');
+.spc-visual--hubs {
+    background-image: url('https://corp.kaltura.com/wp-content/uploads/2024/02/share-image-3.png');
     background-size: cover;
     background-position: center;
 }
 
-.spc-visual--churn {
-    background-image: url('https://d1.awsstatic.com/onedam/marketing-channels/website/aws/en_US/getting-started/approved/images/ww4vg2xb-evs-get-started-1.86a6a9cd936bf3f3cb6e2041aa8225cc385a6059.png');
+.spc-visual--roleplay {
+    background-image: url('https://corp.kaltura.com/wp-content/uploads/2025/12/mobile-hero7.png');
     background-size: cover;
     background-position: center;
 }
@@ -492,28 +492,22 @@ a:hover {
     letter-spacing: 0.1px;
 }
 
-.spc-badge.separation {
-    background: rgba(255, 255, 255, 0.15);
+.spc-badge.agents {
+    background: rgba(0, 110, 250, 0.3);
     color: #fff;
-    border: 1px solid rgba(255, 255, 255, 0.25);
+    border: 1px solid rgba(0, 110, 250, 0.6);
 }
 
-.spc-badge.training {
-    background: rgba(255, 255, 255, 0.15);
+.spc-badge.hubs {
+    background: rgba(0, 200, 100, 0.25);
     color: #fff;
-    border: 1px solid rgba(255, 255, 255, 0.25);
+    border: 1px solid rgba(0, 200, 100, 0.5);
 }
 
-.spc-badge.prospect {
-    background: rgba(255, 255, 255, 0.15);
+.spc-badge.roleplay {
+    background: rgba(150, 50, 250, 0.3);
     color: #fff;
-    border: 1px solid rgba(255, 255, 255, 0.25);
-}
-
-.spc-badge.churn {
-    background: rgba(255, 153, 0, 0.25);
-    color: #fff;
-    border: 1px solid rgba(255, 153, 0, 0.5);
+    border: 1px solid rgba(150, 50, 250, 0.6);
 }
 
 /* ── Card content area ── */
